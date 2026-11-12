@@ -132,21 +132,27 @@ public class OrderApp extends JFrame {
     }
 
     private void setLanguage(String lang, Locale locale) {
-        this.currentLocale = locale;
-        Locale.setDefault(locale);
-        try {
-            this.rb = ResourceBundle.getBundle("messages", locale);
-        } catch (MissingResourceException e) {
-            try {
-                StringBuilder pathBuilder = new StringBuilder();
-                pathBuilder.append("src/messages_").append(lang).append(".properties");
-                InputStream is = new FileInputStream(pathBuilder.toString());
-                this.rb = new PropertyResourceBundle(new InputStreamReader(is, StandardCharsets.UTF_8));
-            } catch (Exception ex) {
-                ex.printStackTrace();
+            this.currentLocale = locale;
+            Locale.setDefault(locale);
+            this.rb = ResourceBundle.getBundle("messages", locale, new UTF8Control());
+        }
+
+        private static class UTF8Control extends ResourceBundle.Control {
+            @Override
+            public ResourceBundle newBundle(String baseName, Locale locale, String format,
+                                            ClassLoader loader, boolean reload)
+                    throws IllegalAccessException, InstantiationException, IOException {
+                String bundleName = toBundleName(baseName, locale);
+                String resourceName = toResourceName(bundleName, "properties");
+                InputStream is = loader.getResourceAsStream(resourceName);
+                if (is == null) {
+                    return null;
+                }
+                try (InputStreamReader reader = new InputStreamReader(is, StandardCharsets.UTF_8)) {
+                    return new PropertyResourceBundle(reader);
+                }
             }
         }
-    }
 
     private void updateUI() {
         if (rb == null) return;
