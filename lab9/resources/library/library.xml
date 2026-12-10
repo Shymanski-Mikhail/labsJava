@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<library>
+    <book available="3" copies="5" id="b1">
+        <title>Война и мир</title>
+        <author>Л. Н. Толстой</author>
+        <year>1869</year>
+        <category>Роман</category>
+        <price>45.50</price>
+    </book>
+    <book available="3" copies="4" id="b2">
+        <title>Анна Каренина</title>
+        <author>Л. Н. Толстой</author>
+        <year>1877</year>
+        <category>Роман</category>
+        <price>39.00</price>
+    </book>
+    <book available="1" copies="3" id="b3">
+        <title>Преступление и наказание</title>
+        <author>Ф. М. Достоевский</author>
+        <year>1866</year>
+        <category>Роман</category>
+        <price>35.00</price>
+    </book>
+    <book available="2" copies="2" id="b4">
+        <title>Идиот</title>
+        <author>Ф. М. Достоевский</author>
+        <year>1869</year>
+        <category>Роман</category>
+        <price>30.00</price>
+    </book>
+    <book available="3" copies="3" id="b5">
+        <title>Братья Карамазовы</title>
+        <author>Ф. М. Достоевский</author>
+        <year>1880</year>
+        <category>Роман</category>
+        <price>41.00</price>
+    </book>
+    <book available="5" copies="6" id="b6">
+        <title>Мастер и Маргарита</title>
+        <author>М. А. Булгаков</author>
+        <year>1967</year>
+        <category>Роман</category>
+        <price>37.00</price>
+    </book>
+    <book available="2" copies="2" id="b7">
+        <title>Собачье сердце</title>
+        <author>М. А. Булгаков</author>
+        <year>1925</year>
+        <category>Повесть</category>
+        <price>25.00</price>
+    </book>
+    <book available="5" copies="5" id="b8">
+        <title>Гарри Поттер и философский камень</title>
+        <author>Дж. К. Роулинг</author>
+        <year>1997</year>
+        <category>Фэнтези</category>
+        <price>42.00</price>
+    </book>
+    <book available="2" copies="4" id="b9">
+        <title>Гарри Поттер и тайная комната</title>
+        <author>Дж. К. Роулинг</author>
+        <year>1998</year>
+        <category>Фэнтези</category>
+        <price>42.00</price>
+    </book>
+    <book available="3" copies="3" id="b10">
+        <title>1984</title>
+        <author>Дж. Оруэлл</author>
+        <year>1949</year>
+        <category>Антиутопия</category>
+        <price>29.00</price>
+    </book>
+    <book available="4" copies="4" id="b11">
+        <title>Скотный двор</title>
+        <author>Дж. Оруэлл</author>
+        <year>1945</year>
+        <category>Повесть</category>
+        <price>21.00</price>
+    </book>
+    <book available="1" copies="2" id="b12">
+        <title>Дюна</title>
+        <author>Ф. Герберт</author>
+        <year>1965</year>
+        <category>Фантастика</category>
+        <price>48.00</price>
+    </book>
+    <book available="5" copies="5" id="b13">
+        <title>Граф Монте-Кристо</title>
+        <author>А. Дюма</author>
+        <year>1844</year>
+        <category>Приключения</category>
+        <price>46.00</price>
+    </book>
+    <book available="3" copies="3" id="b14">
+        <title>Три мушкетёра</title>
+        <author>А. Дюма</author>
+        <year>1844</year>
+        <category>Приключения</category>
+        <price>38.00</price>
+    </book>
+    <book available="4" copies="4" id="b15">
+        <title>Шерлок Холмс: Этюд в багровых тонах</title>
+        <author>А. Конан Дойл</author>
+        <year>1887</year>
+        <category>Детектив</category>
+        <price>32.00</price>
+    </book>
+    <book available="2" copies="2" id="b16">
+        <title>Приключения Шерлока Холмса</title>
+        <author>А. Конан Дойл</author>
+        <year>1892</year>
+        <category>Детектив</category>
+        <price>34.00</price>
+    </book>
+    <book available="2" copies="3" id="b100">
+        <title>Архитектура ЭВМ</title>
+        <author>Таненбаум Э.</author>
+        <year>2020</year>
+        <category>Информатика</category>
+        <price>65.00</price>
+    </book>
+</library>

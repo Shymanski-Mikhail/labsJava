@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<users>
+    <user role="LIBRARIAN" username="admin">
+        <password>admin</password>
+        <fullName>Главный библиотекарь</fullName>
+        <loans/>
+    </user>
+    <user role="READER" username="ivanov">
+        <password>1234</password>
+        <fullName>Иванов Иван Иванович</fullName>
+        <loans>
+            <loan bookId="b1">
+                <title>Война и мир</title>
+                <author>Л. Н. Толстой</author>
+                <issueDate>2026-12-20 10:30</issueDate>
+            </loan>
+        </loans>
+    </user>
+    <user role="READER" username="petrova">
+        <password>1234</password>
+        <fullName>Петрова Анна Сергеевна</fullName>
+        <loans>
+            <loan bookId="b100">
+                <title>Архитектура ЭВМ</title>
+                <author>Таненбаум Э.</author>
+                <issueDate>2026-12-24 11:37</issueDate>
+            </loan>
+        </loans>
+    </user>
+</users>
